@@ -1,0 +1,238 @@
+﻿<p align="center">
+  <img src="./banner.svg" alt="Hari Kothapalli Banner" width="100%">
+</p>
+
+<h3 align="center">✨ AI &amp; Full-Stack Software Engineer ✨</h3>
+
+<p align="center">
+  <a href="mailto:harikothapalli231@gmail.com">
+    <img src="https://img.shields.io/badge/Email-harikothapalli231%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.linkedin.com/in/hari-kothapalli/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/HariKothapalli02">
+    <img src="https://img.shields.io/badge/GitHub-HariKothapalli02-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
+
+---
+
+### 💼 Objective &amp; Profile
+
+<p><strong>Kothapalli Hari Venkata Sai Mani Kumar</strong></p>
+<blockquote>
+  Passionate AI and Full-Stack Developer with hands-on experience in building web applications, AI-powered platforms, and automation systems. Skilled in Python, React, Flask, and modern web technologies with a strong interest in artificial intelligence, automation, and scalable software development. Seeking opportunities to contribute technical expertise while continuously learning and growing in a dynamic environment.
+</blockquote>
+<p>📱 <strong>Contact:</strong> (+91) 9347892915 | Eluru, Andhra Pradesh, India</p>
+
+---
+
+<table width="100%">
+  <tr>
+    <td valign="top">
+      <h3>🎓 Education</h3>
+      <ul>
+        <li>
+          <strong>B.Tech in Computer Engineering &amp; AI</strong><br/>
+          <em>Sri Vasavi Engineering College, Tadepalligudem</em><br/>
+          <span>2024 - Present</span>
+        </li>
+        <br/>
+        <li>
+          <strong>Diploma (DCME)</strong><br/>
+          <em>Sir Crr Polytechnic College, Eluru</em><br/>
+          <span>2021 - 2024</span>
+        </li>
+      </ul>
+      <img src="./spacer.svg" width="375" height="1" alt="">
+    </td>
+    <td valign="top">
+      <h3>🏅 Certifications</h3>
+      <ul>
+        <li>
+          <strong>Python Programming</strong><br/>
+          <em>VIT Institute</em> - 2022
+        </li>
+        <br/>
+        <li>
+          <strong>Core Java</strong><br/>
+          <em>VIT Institute</em> - 2023
+        </li>
+      </ul>
+      <img src="./spacer.svg" width="375" height="1" alt="">
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ My Technology Toolkit
+
+<table width="100%">
+  <tr>
+    <td valign="top">
+      <strong>💻 Languages</strong><br/>
+      &bull; Python <br/>
+      &bull; C <br/>
+      &bull; Java <br/>
+      &bull; JavaScript
+      <br/><br/>
+      <img src="./spacer.svg" width="245" height="1" alt="">
+    </td>
+    <td valign="top">
+      <strong>⚙️ Frameworks &amp; DBs</strong><br/>
+      &bull; Flask <br/>
+      &bull; React <br/>
+      &bull; MongoDB <br/>
+      &bull; MySQL
+      <br/><br/>
+      <img src="./spacer.svg" width="245" height="1" alt="">
+    </td>
+    <td valign="top">
+      <strong>🤖 Tech &amp; Automation</strong><br/>
+      &bull; n8n (Learning) <br/>
+      &bull; HTML5 &amp; CSS3 <br/>
+      &bull; AI API Integration <br/>
+      &bull; Git &amp; Version Control
+      <br/><br/>
+      <img src="./spacer.svg" width="245" height="1" alt="">
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🌟 Portfolio &amp; Projects
+
+<table width="100%">
+  <!-- Project 1 -->
+  <tr>
+    <td style="padding-bottom: 20px;">
+      <h4>⚖️ <a href="https://nyayavyavasth.vercel.app/">Nyaya Vyavastha</a> 🏆 <em>3rd Prize - Hackathon Winner</em></h4>
+      <p>A legal awareness and justice-focused web platform designed to simplify legal information by providing accessible resources, structured guidance on procedures, and user-friendly navigation of rights, laws, and judicial processes.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS">
+      </p>
+    </td>
+  </tr>
+  <!-- Project 2 -->
+  <tr>
+    <td style="padding-bottom: 20px;">
+      <h4>📚 <a href="https://lernyx.vercel.app/">Learn Ex (Lernyx)</a> 🏆 <em>2nd Prize - Hackelerate Winner</em></h4>
+      <p>An AI-powered educational platform designed to provide intelligent learning assistance, simplified explanations of complex topics, and curated study resources to enhance student learning experiences.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+        <img src="https://img.shields.io/badge/AI_Integration-000000?style=flat-square" alt="AI">
+      </p>
+    </td>
+  </tr>
+  <!-- Project 3 -->
+  <tr>
+    <td style="padding-bottom: 20px;">
+      <h4>🏋️ <a href="https://project-10-5i32.onrender.com/">Fit Track</a></h4>
+      <p>A comprehensive fitness tracking web application that enables users to log workouts, monitor fitness progress, and analyze performance through interactive charts, analytics, and personalized tracking features.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+        <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" alt="Render">
+      </p>
+    </td>
+  </tr>
+  <!-- Project 4 -->
+  <tr>
+    <td style="padding-bottom: 20px;">
+      <h4>🛒 <a href="http://br4ev.vercel.app/">Online Men's E-Commerce</a></h4>
+      <p>A modern e-commerce platform for men's fashion that offers product catalog browsing, shopping cart functionality, secure checkout, order management, and a seamless online shopping experience.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+      </p>
+    </td>
+  </tr>
+  <!-- Project 5 -->
+  <tr>
+    <td style="padding-bottom: 20px;">
+      <h4>🏫 College Management System <em>(Not Deployed)</em></h4>
+      <p>A full-scale ERP solution for educational institutions featuring student information management, faculty and administration portals, attendance monitoring, timetable automation, and academic record management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+      </p>
+    </td>
+  </tr>
+  <!-- Project 6 -->
+  <tr>
+    <td style="padding-bottom: 20px;">
+      <h4>🎓 <a href="http://16.16.183.242/">Best Outgoing Student Portal</a></h4>
+      <p>A student achievement and recognition platform designed to manage and showcase outstanding student performance, academic excellence, extracurricular accomplishments, and institutional rankings.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
+        <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
+      </p>
+    </td>
+  </tr>
+  <!-- Project 7 -->
+  <tr>
+    <td>
+      <h4>🤖 Automated News Delivery System</h4>
+      <p>An intelligent n8n-based automation workflow that automatically triggers every day at 9:00 AM, fetches the latest news from the Sakshi News website, processes and summarizes the content, and delivers news updates via an automated email pipeline.</p>
+      <p>
+        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/Automation-000000?style=flat-square" alt="Automation">
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏆 Achievements
+
+<ul>
+  <li><strong>3rd Prize - Nyaya Vyavastha:</strong> Secured 3rd place in a 24-Hour Hackathon (cash prize of ₹ 5,000) for developing a legal awareness web platform.</li>
+  <br/>
+  <li><strong>2nd Prize - Learn Ex:</strong> Won 2nd place in the Hackelerate Hackathon (cash prize of ₹ 1,500) for building an AI-powered educational platform.</li>
+</ul>
+
+---
+
+### 💪 Key Strengths
+
+<ul>
+  <li><strong>Quick Learner:</strong> Adaptable and fast to integrate new technologies.</li>
+  <br/>
+  <li><strong>Organized:</strong> Excellent time management and organizational skills.</li>
+  <br/>
+  <li><strong>Self-Motivated:</strong> Passionate about continuous learning and development.</li>
+</ul>
+
+---
+
+### 📊 GitHub Dashboard &amp; Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HariKothapalli02&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=818cf8&text_color=94a3b8&icon_color=c084fc" width="48%" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HariKothapalli02&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=818cf8&text_color=94a3b8" width="48%" alt="Top Languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HariKothapalli02&theme=tokyonight&hide_border=true&background=0f172a&stroke=818cf8&ring=c084fc&fire=f472b6&currStreakLabel=94a3b8" width="85%" alt="GitHub Streak">
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HariKothapalli02&style=flat-square&color=818cf8" alt="Profile Views">
+</p>
+
+<h4 align="center">✨ "Automating the repetitive, designing the exceptional." ✨</h4>
